@@ -30,12 +30,14 @@ Proyek ini dibuat untuk memenuhi **Tugas Besar Mata Kuliah Algoritma dan Pemrogr
 ## 📂 Struktur File
 
 ```text
-├── DataGenerator.java     # Pembangkit 10.000 data acak tahun terbit (seed: 42)
+├── DataGenerator.java     # Pembangkit 10.000 data acak tahun terbit
 ├── QuickSort.java         # Implementasi Quick Sort (middle-element pivot)
 ├── SelectionSort.java     # Implementasi Selection Sort
 ├── LinearSearch.java      # Implementasi Linear Search
 ├── FibonacciSearch.java   # Implementasi Fibonacci Search
-└── MainExperiment.java    # Menu utama (Mode Demo & Mode Instant Calc)
+├── Helpers.java           # Fungsi Formater dan Uji coba algortima
+├── RunMode.java           # Fungsi Mode pada Aplikasi (Mode Demo & Mode Tabel Average)
+└── MainExperiment.java    # Menu utama 
 ```
 
 ---
@@ -99,10 +101,3 @@ Pastikan Anda sudah menginstal **JDK (Java Development Kit)**.
 | **Selection Sort** | $O(n^2)$ | $O(n^2)$ | $O(n^2)$ | $O(1)$ |
 | **Linear Search** | $O(1)$ | $O(n)$ | $O(n)$ | $O(1)$ |
 | **Fibonacci Search** | $O(1)$ | $O(\log n)$ | $O(\log n)$ | $O(1)$ |
-
----
-
-## 💡 Kesimpulan
-
-* **Sorting:** **Quick Sort** jauh lebih unggul dibandingkan **Selection Sort** karena kompleksitas rata-rata $O(n \log n)$ menghasilkan waktu eksekusi sekitar **19× lebih cepat** pada 10.000 data acak. *Selection Sort* selalu melakukan tepat $\frac{n(n-1)}{2}$ perbandingan pada kondisi apa pun ($O(n^2)$).
-* **Searching:** Pada data katalog perpustakaan yang sudah terurut *ascending*, **Fibonacci Search** ($O(\log n)$) sangat efisien dibandingkan **Linear Search** ($O(n)$) karena mampu memangkas perbandingan kasus terburuk pada 10.000 data dari **10.000** menjadi hanya **19** perbandingan (**pengurangan 99,8%**).
