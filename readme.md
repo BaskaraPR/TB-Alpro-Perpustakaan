@@ -7,9 +7,10 @@ Proyek ini dibuat untuk memenuhi **Tugas Besar Mata Kuliah Algoritma dan Pemrogr
 ---
 ## Live Demo
 [![Run on JDoodle](https://img.shields.io/badge/Run%20on-JDoodle-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.jdoodle.com/ga/hj3y-h7sb-bwb7)
-Jalankan Code Langsung Tanpa Instalasi
 ---
+Jalankan Code Langsung Tanpa Instalasi! Klik badge di atas untuk mengakses live demo.
 
+---
 ## 👥 Identitas Kelompok
 
 * **Kelas:** Algoritma Pemrograman 3A
