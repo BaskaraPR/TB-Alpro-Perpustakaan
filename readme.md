@@ -5,6 +5,10 @@
 Proyek ini dibuat untuk memenuhi **Tugas Besar Mata Kuliah Algoritma dan Pemrograman** di Program Studi Informatika, Fakultas Teknik, Universitas Muhammadiyah Malang (2026). Program ini mengimplementasikan dan membandingkan kinerja dua algoritma *sorting* (**Quick Sort** dan **Selection Sort**) serta dua algoritma *searching* (**Linear Search** dan **Fibonacci Search**) menggunakan bahasa pemrograman Java.
 
 ---
+## Live Demo
+[![Run on JDoodle](https://img.shields.io/badge/Run%20on-JDoodle-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.jdoodle.com/ga/hj3y-h7sb-bwb7)
+Jalankan Code Langsung Tanpa Instalasi
+---
 
 ## 👥 Identitas Kelompok
 
@@ -64,8 +68,7 @@ Pastikan Anda sudah menginstal **JDK (Java Development Kit)**.
 
 4. Pilih mode yang diinginkan pada menu terminal:
    * **`1` (Mode Demo):** Menampilkan *preview* 20 data pertama sebelum & sesudah *sorting*, serta fitur pencarian target manual.
-   * **`2` (Mode Instant Calc):** Menjalankan seluruh skenario eksperimen (rata-rata 5 percobaan) dan menampilkan tabel hasil.
-   * **`3` (Jalankan Keduanya):** Menjalankan Mode Demo dilanjutkan Mode Instant Calc.
+   * **`2` (Mode Tabel Rata - Rata):** Menjalankan seluruh skenario eksperimen (rata-rata 5 percobaan) dan menampilkan tabel hasil.
 
 ---
 
