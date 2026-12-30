@@ -6,7 +6,7 @@ Proyek ini dibuat untuk memenuhi **Tugas Besar Mata Kuliah Algoritma dan Pemrogr
 
 ---
 ## Live Demo
-[![Run on JDoodle](https://img.shields.io/badge/Run%20on-JDoodle-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.jdoodle.com/ga/hj3y-h7sb-bwb7)
+[![Run on OnlineGDB](https://img.shields.io/badge/Run%20on-OnlineGDB-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.onlinegdb.com/edit/8Mz076oKh)
 ---
 Jalankan Code Langsung Tanpa Instalasi! Klik badge di atas untuk mengakses live demo.
 
